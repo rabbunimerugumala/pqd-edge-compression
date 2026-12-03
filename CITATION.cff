@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. The journal reference will be added after publication."
+title: "Quantization versus pruning of compact 1D-CNNs for resource-constrained power quality disturbance classification under noise: code, models and measurements"
+type: software
+authors:
+  - family-names: Merugumala
+    given-names: Rabbuni
+    email: rabbuni144@gmail.com
+    orcid: "https://orcid.org/0009-0003-5671-7457"
+    affiliation: "Seshadri Rao Gudlavalleru Engineering College, India"
+repository-code: "https://github.com/rabbunimerugumala/pqd-edge-compression"
+license: MIT
+date-released: 2026-12-03
+keywords:
+  - power quality disturbance
+  - 1D-CNN
+  - quantization
+  - pruning
+  - TinyML
+  - ESP32-S3

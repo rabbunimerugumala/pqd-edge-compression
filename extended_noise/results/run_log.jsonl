@@ -1,0 +1,10 @@
+{"seed": 42, "arch": "cnn", "fp32_epochs": 114, "fp32_train_s": 1763.0758349895477, "qat_mode": "full", "total_s": 4596.877399682999}
+{"seed": 42, "arch": "ccanet", "fp32_epochs": 74, "fp32_train_s": 634.47767329216, "qat_mode": "annotated (output-quantized Multiply/BN)", "total_s": 2676.8127319812775}
+{"seed": 43, "arch": "cnn", "fp32_epochs": 72, "fp32_train_s": 1097.6230928897858, "qat_mode": "full", "total_s": 3876.7507700920105}
+{"seed": 43, "arch": "ccanet", "fp32_epochs": 54, "fp32_train_s": 534.9884812831879, "qat_mode": "annotated (output-quantized Multiply/BN)", "total_s": 2575.4346313476562}
+{"seed": 44, "arch": "cnn", "fp32_epochs": 65, "fp32_train_s": 955.1267380714417, "qat_mode": "full", "total_s": 4033.265034198761}
+{"seed": 44, "arch": "ccanet", "fp32_epochs": 53, "fp32_train_s": 514.3751316070557, "qat_mode": "annotated (output-quantized Multiply/BN)", "total_s": 2677.5886886119843}
+{"seed": 45, "arch": "cnn", "fp32_epochs": 97, "fp32_train_s": 1491.1928176879883, "qat_mode": "full", "total_s": 4169.936790466309}
+{"seed": 45, "arch": "ccanet", "fp32_epochs": 51, "fp32_train_s": 493.5261027812958, "qat_mode": "annotated (output-quantized Multiply/BN)", "total_s": 2606.5438144207}
+{"seed": 46, "arch": "cnn", "fp32_epochs": 120, "fp32_train_s": 1861.2205646038055, "qat_mode": "full", "total_s": 4699.705334663391}
+{"seed": 46, "arch": "ccanet", "fp32_epochs": 64, "fp32_train_s": 625.3937005996704, "qat_mode": "annotated (output-quantized Multiply/BN)", "total_s": 2754.7455220222473}

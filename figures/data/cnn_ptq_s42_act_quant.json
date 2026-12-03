@@ -1,0 +1,30 @@
+{
+ "serving_default_input:0": [
+  0.0165963564068079,
+  2.0
+ ],
+ "cnn/relu3/Relu;cnn/bn3/FusedBatchNormV3;cnn/conv3/Conv2D": [
+  0.0,
+  0.0
+ ],
+ "cnn/relu2/Relu;cnn/bn2/FusedBatchNormV3;cnn/conv2/Conv2D": [
+  0.0,
+  0.0
+ ],
+ "cnn/relu1/Relu;cnn/bn1/FusedBatchNormV3;cnn/conv1/Conv2D": [
+  0.0,
+  0.0
+ ],
+ "cnn/relu1/Relu;cnn/bn1/FusedBatchNormV3;cnn/conv1/Conv2D1": [
+  0.03993648663163185,
+  -128.0
+ ],
+ "cnn/relu2/Relu;cnn/bn2/FusedBatchNormV3;cnn/conv2/Conv2D1": [
+  0.036781102418899536,
+  -128.0
+ ],
+ "cnn/relu3/Relu;cnn/bn3/FusedBatchNormV3;cnn/conv3/Conv2D1": [
+  0.39470645785331726,
+  -128.0
+ ]
+}

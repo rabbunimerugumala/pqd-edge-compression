@@ -1,0 +1,14 @@
+# regenerated data and run outputs
+PQD_paper/
+PQD_paper_snr10/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# extra figure formats written by the scripts (PNG and PDF are committed)
+figures/*.svg
+figures/*.tif
+# ESP-IDF build products
+esp32s3/build/
+esp32s3/managed_components/
+esp32s3/sdkconfig
+esp32s3/sdkconfig.old
